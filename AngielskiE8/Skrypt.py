@@ -330,3 +330,9 @@ st.markdown("---")
 st.caption(
     "Aplikacja o charakterze edukacyjnym. Audio generated via ElevenLabs."
 )
+
+# --- STOPKA ---
+st.divider()
+st.caption("Created by Radar | Founder & CTO")
+st.caption("Grafika: Menorek | Youtuber")
+st.caption("Tester: Bat0nik")
