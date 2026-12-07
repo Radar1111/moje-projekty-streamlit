@@ -311,3 +311,9 @@ if przycisk_sprawdz:
                 f"👍 **Wynik: {punkty} / 5 pkt.** Dobra robota! Przeczytaj wyjaśnienia powyżej, aby poprawić drobne błędy.")
         else:
             st.warning(f"📚 **Wynik: {punkty} / 5 pkt.** Pobaw się jeszcze suwakami na górze strony i spróbuj ponownie!")
+
+# --- STOPKA ---
+st.divider()
+st.caption("Created by Radar | Founder & CTO")
+st.caption("Grafika: Menorek | Youtuber")
+st.caption("Tester: Bat0nik")
