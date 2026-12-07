@@ -157,3 +157,9 @@ else:
     st.error("Nie znaleziono pliku `tenses.json` lub plik jest uszkodzony / pusty.")
     st.info(
         "Upewnij się, że plik `tenses.json` znajduje się w tym samym katalogu co skrypt i ma poprawną strukturę JSON.")
+
+# --- STOPKA ---
+st.divider()
+st.caption("Created by Radar | Founder & CTO")
+st.caption("Grafika: Menorek | Youtuber")
+st.caption("Tester: Bat0nik")
