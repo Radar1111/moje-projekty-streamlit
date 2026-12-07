@@ -294,3 +294,9 @@ if questions:
             st.rerun()
 else:
     st.info("Brak pytań w tej kategorii lub baza danych jest pusta.")
+
+# --- STOPKA ---
+st.divider()
+st.caption("Created by Radar | Founder & CTO")
+st.caption("Grafika: Menorek | Youtuber")
+st.caption("Tester: Bat0nik")
