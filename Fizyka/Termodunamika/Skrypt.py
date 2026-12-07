@@ -203,3 +203,9 @@ elif podrozdzial == "5. Quiz Sprawdzający":
         else:
             st.error(
                 "Spróbuj przeczytać lekcje jeszcze raz i podejść do quizu ponownie! Pouczysz się i na pewno pójdzie lepiej. 💪")
+
+# --- STOPKA ---
+st.divider()
+st.caption("Created by Radar | Founder & CTO")
+st.caption("Grafika: Menorek | Youtuber")
+st.caption("Tester: Bat0nik")
