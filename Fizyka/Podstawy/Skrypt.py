@@ -211,3 +211,9 @@ with tab4:
 # Stopka edukacyjna
 st.markdown("---")
 st.caption("Aplikacja stworzona jako interaktywny pomocnik do nauki fizyki dla uczniów klasy 7 szkół podstawowych.")
+
+# --- STOPKA ---
+st.divider()
+st.caption("Created by Radar | Founder & CTO")
+st.caption("Grafika: Menorek | Youtuber")
+st.caption("Tester: Bat0nik")
