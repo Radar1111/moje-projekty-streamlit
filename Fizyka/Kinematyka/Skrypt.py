@@ -434,3 +434,9 @@ with tab4:
             st.success(
                 f"➡️ {kmh_input:.1f} km/h to dokładnie {ms_output:.2f} m/s"
             )
+
+# --- STOPKA ---
+st.divider()
+st.caption("Created by Radar | Founder & CTO")
+st.caption("Grafika: Menorek | Youtuber")
+st.caption("Tester: Bat0nik")
