@@ -319,3 +319,9 @@ elif temat == "6. Quiz Chemiczny":
             st.warning(f"Dobry wynik! ({punkty}/9). Przejrzyj jeszcze raz tematy, w których pojawiły się błędy. 📚")
         else:
             st.error("Wróć do teorii w menu, powtórz materiał i spróbuj ponownie! Dasz radę! 💪")
+
+# --- STOPKA ---
+st.divider()
+st.caption("Created by Radar | Founder & CTO")
+st.caption("Grafika: Menorek | Youtuber")
+st.caption("Tester: Bat0nik")
